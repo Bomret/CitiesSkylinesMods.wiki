@@ -5,6 +5,7 @@ This wiki documents the Cities: Skylines mods in the CitiesSkylinesMods reposito
 ## Player Guide
 
 - [Natural Lighting](https://github.com/bomret/CitiesSkylinesMods/wiki/Natural-Lighting): What the lighting mod changes, its settings, and the mods it conflicts with.
+- [Remove Chirper](https://github.com/bomret/CitiesSkylinesMods/wiki/Remove-Chirper): What the Chirper mod removes and how to use it.
 
 These pages explain what each mod changes, how to configure it, and what to do when something goes wrong.
 
