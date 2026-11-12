@@ -13,5 +13,6 @@ These pages explain what each mod changes, how to configure it, and what to do w
 
 - [Architecture](https://github.com/bomret/CitiesSkylinesMods/wiki/Architecture): How the mods, the shared library, and the feature lifecycle fit together.
 - [Build and release](https://github.com/bomret/CitiesSkylinesMods/wiki/Build-and-release): How to build, publish, and release a mod to the Steam Workshop.
+- [Shader pipeline](https://github.com/bomret/CitiesSkylinesMods/wiki/Shader-pipeline): How the Unity project builds the shader bundle and how the mod loads it.
 
 These pages explain how the mods are built, how they fit together, and how a release reaches the Steam Workshop.
