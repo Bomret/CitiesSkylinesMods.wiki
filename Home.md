@@ -1,1 +1,11 @@
-Welcome to the CitiesSkylinesMods wiki!
+# Cities: Skylines mods
+
+This wiki documents the Cities: Skylines mods in the CitiesSkylinesMods repository. The mods run on Windows and macOS, the two platforms the game supports. The source code is on [GitHub](https://github.com/bomret/CitiesSkylinesMods).
+
+## Player Guide
+
+These pages explain what each mod changes, how to configure it, and what to do when something goes wrong.
+
+## Developer Docs
+
+These pages explain how the mods are built, how they fit together, and how a release reaches the Steam Workshop.
