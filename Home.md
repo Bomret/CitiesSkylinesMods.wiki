@@ -8,4 +8,6 @@ These pages explain what each mod changes, how to configure it, and what to do w
 
 ## Developer Docs
 
+- [Architecture](https://github.com/bomret/CitiesSkylinesMods/wiki/Architecture): How the mods, the shared library, and the feature lifecycle fit together.
+
 These pages explain how the mods are built, how they fit together, and how a release reaches the Steam Workshop.
