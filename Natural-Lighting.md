@@ -23,14 +23,15 @@ Open **Options**, then **Mod Settings**, then **Natural Lighting**. The group **
 
 ## Compatibility
 
-The mod supports game version 1.19.2-f3. It replaces Softer Shadows, which the mod does not detect, so unsubscribe from it yourself. The mod conflicts with Daylight Classic, Render It!, Lumina, Sun Shafts, Sun Shafts (Chinese), and PostProcessFX - Multi-platform, because those mods change the same lighting values.
+The mod supports game version 1.19.2-f3. The mod conflicts with Daylight Classic, Softer Shadows, Render It!, Lumina, Sun Shafts, Sun Shafts (Chinese), and PostProcessFX - Multi-platform, because those mods change the same lighting values.
 
-When the mod detects one of the conflicting mods, it switches all its effects off. The settings panel then shows a message that names the detected mod. You have two options:
+When the mod detects a conflicting mod, it switches all its effects off. The settings panel then shows a message that names the first conflicting mod among the loaded mods. If several conflicting mods are enabled, the panel names only that one and does not list the others. You have two options:
 
-1. Disable the other mod.
+1. Disable the conflicting mods.
 2. Select **Enable anyway** in the Natural Lighting settings.
 
-With **Enable anyway**, both mods apply their values and the result is a mix of the two. The game does not crash. Use this only if you know the other mod well, for example to start from Natural Lighting and then fine tune with Render It! or Lumina.
+With **Enable anyway**, every enabled mod applies its values and the result is a mix of them. The game does not crash. Use this only if you know the conflicting mods well, for example to start from Natural Lighting and then fine tune with Render It! or Lumina.
 
 See [[Troubleshooting]] if the effects do not appear.
+
 
