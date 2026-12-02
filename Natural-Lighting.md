@@ -1,4 +1,3 @@
-
 # Natural Lighting
 
 Natural Lighting adjusts the in-game lighting of Cities: Skylines to look more natural. The game tints everything yellow by default, and shadows on buildings look harsh. The mod removes the tint and softens those shadows without any setup. It needs no configuration, and it does not use Harmony, so it also runs on Apple Silicon hardware. It does not change save files.
@@ -23,7 +22,7 @@ Open **Options**, then **Mod Settings**, then **Natural Lighting**. The group **
 
 ## Compatibility
 
-The mod supports game version 1.19.2-f3. The mod conflicts with Daylight Classic, Softer Shadows, Render It!, Lumina, Sun Shafts, Sun Shafts (Chinese), and PostProcessFX - Multi-platform, because those mods change the same lighting values.
+The mod supports game version 1.21.2-f5. The mod conflicts with Daylight Classic, Softer Shadows, Render It!, Lumina, Sun Shafts, Sun Shafts (Chinese), and PostProcessFX - Multi-platform, because those mods change the same lighting values.
 
 When the mod detects a conflicting mod, it switches all its effects off. The settings panel then shows a message that names the first conflicting mod among the loaded mods. If several conflicting mods are enabled, the panel names only that one and does not list the others. You have two options:
 
