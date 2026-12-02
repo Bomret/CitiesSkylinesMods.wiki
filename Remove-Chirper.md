@@ -6,6 +6,6 @@ Use it when you want no Chirper messages at all. The mod has no settings and no 
 
 ## Compatibility
 
-The mod supports game version 1.19.2-f3. It does not use Harmony and does not change save files, so you can add or remove it in an existing save. It works together with Hide It!. No other mod is known to conflict with it.
+The mod supports game version 1.21.2-f5. It does not use Harmony and does not change save files, so you can add or remove it in an existing save. It works together with Hide It!. No other mod is known to conflict with it.
 
 If Chirper still appears, check the game log for the line `[RemoveChirper] Error removing Chirper`.
