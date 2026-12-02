@@ -57,8 +57,8 @@ To upload a release:
 1. Run `mise run workshop:<package> -- --dry-run`. The task runs every check and shows the change note, the description, and the file list, with the quotes converted. It does not contact Steam.
 2. Run `mise run workshop:<package>`. SteamCMD asks for your password and, on the first login, your Steam Guard code. The task never reads or stores either.
 
-After SteamCMD exits, the task reads the item through the public Steam Web API every 15 s. It waits up to 5 min, or up to 1 min when SteamCMD exited with an error. It compares the live description with `SteamWorkshop.md` with its quotes converted, and reports one of three results:
+After SteamCMD exits, the task reads the item through the public Steam Web API every 15 s. It waits up to 5 min, or up to 1 min when SteamCMD exited with an error. It waits for the item's update time or its description to change. Steam keeps the update time when an upload changes only the description, so a changed description also counts. When SteamCMD exited 0 and the item already held the converted description before the upload, nothing changes, so the task compares the first read at once. The task compares the live description with `SteamWorkshop.md` with its quotes converted, and reports one of three results:
 
-- Exit code 0: the item's update time moved, and its description matches.
+- Exit code 0: the item changed, or SteamCMD exited 0 on an item that already held the description, and the live description matches.
 - Exit code 1: the live description differs. The message names the first difference. Fix the live description on the item page.
-- Exit code 2: the update time did not move in that time, so the result is unverified. The message names SteamCMD's exit code. Check the item page.
+- Exit code 2: neither the update time nor the description changed in that time, so the result is unverified. The message names SteamCMD's exit code. Check the item page.
