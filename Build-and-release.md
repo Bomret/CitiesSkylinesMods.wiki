@@ -11,7 +11,16 @@ Run `mise install` to get both runtimes. Then run `mise run setup` once. It runs
 
 ## Build
 
-Run `dotnet build CitiesSkylinesMods.slnx` from the repository root. The build compiles every mod and runs the `Microsoft.Extensions.StaticAnalysis` analyzers. Because the repository has no tests, a passing build is the check that a change compiles and passes the analyzers.
+Run `dotnet build CitiesSkylinesMods.slnx` from the repository root. The build compiles every mod and runs the `Microsoft.Extensions.StaticAnalysis` analyzers. A passing build shows that a change compiles and passes the analyzers. That is the compile-and-analyzer part of verification, and the Test section adds the rest.
+
+## Test
+
+The tests cover the Workshop upload tool in `apps/WorkshopUpload`, so a change that breaks one of its checks fails a test before it reaches an upload. They are MSTest tests in the project `apps/WorkshopUpload.Tests`. They never run an upload and never contact Steam. The mods and the shared library have no tests, because they run only inside the game. Test a change to a mod by hand in the game, with `publish`.
+
+Two commands run the tests:
+
+- `dotnet test --project apps/WorkshopUpload.Tests` runs the tests alone. It needs no game, no SteamCMD, no Steam login, and no network access.
+- `dotnet test --solution CitiesSkylinesMods.slnx` builds every project, as `dotnet build` does, and then runs the tests. Like the build, it needs the game installed.
 
 ## Publish
 
@@ -62,3 +71,4 @@ After SteamCMD exits, the task reads the item through the public Steam Web API e
 - Exit code 0: the item changed, or SteamCMD exited 0 on an item that already held the description, and the live description matches.
 - Exit code 1: the live description differs. The message names the first difference. Fix the live description on the item page.
 - Exit code 2: neither the update time nor the description changed in that time, so the result is unverified. The message names SteamCMD's exit code. Check the item page.
+
